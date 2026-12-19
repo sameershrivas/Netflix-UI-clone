@@ -15,5 +15,3 @@ A Netflix-inspired website UI built using **HTML, CSS, and JavaScript**, featuri
 
 ### 🎯 Purpose
 Created to practice frontend development and improve UI design skills.
-
-**Developer:** Sameer Shrivas
