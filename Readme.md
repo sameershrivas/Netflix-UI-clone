@@ -1,6 +1,6 @@
 # 🎬 Netflix UI Clone
 
-A Netflix-inspired website UI built using **HTML, CSS, and JavaScript**, featuring movie thumbnails, background images, and a modern interface.
+A Netflix-inspired website UI built using **HTML, CSS, and JavaScript**, featuring movie thumbnails, background images, and a modern interface
 
 ### 🛠️ Tech Stack
 - HTML5
